@@ -21,6 +21,7 @@ Run, in this order:
 3. fr.tp.slr201.projects.robotsim.service.simulation > src/main/java > fr.tp.slr201.projects.robotsim.service.simulation > Application.java > Run As > Java Application (port 8082), wait for "Started Application"
 4. fr.tp.inf112.projects.robotsim > config > SimulatorApplication.launch > Run As > SimulatorApplication
 
+
 In the window:
 1. File > Save Canvas (type a name) or File > Open Canvas (test1.factory ... test4.factory, puck-factory.factory). The model has to be saved or opened before Start, because the microservice reads it from the persistence server.
 2. Animation > Start Animation (the first start of a new model takes 2-3 s).
